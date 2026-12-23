@@ -1,0 +1,9 @@
+# Segredos: só o .env.example vai para o repositório
+.env
+
+# Ambiente / cache
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
